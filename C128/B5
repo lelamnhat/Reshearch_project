@@ -16,6 +16,4 @@ for book in books:
     print(book)
 
 books[1].author = "An"
-
-for book in books:
-    print(book)
+print(books[1])
