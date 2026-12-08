@@ -1,0 +1,26 @@
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def total_price(self, quantity):
+        return self.price * quantity
+
+
+class DeliveryProduct(Product):
+    def __init__(self, name, price, delivery_fee):
+        super().__init__(name, price)
+        self.delivery_fee = delivery_fee
+
+    def total_price(self, quantity):
+        return super().total_price(quantity) + self.delivery_fee
+
+
+p1 = DeliveryProduct("Sản phẩm", 20000, 10000)
+
+print(p1.total_price(1))
+print(p1.total_price(3))
+
+p2 = DeliveryProduct("Sản phẩm", 20000, 0)
+
+print(p2.total_price(3))
