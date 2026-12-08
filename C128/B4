@@ -1,0 +1,22 @@
+class StudentScore:
+    def __init__(self):
+        self.__score = 0
+
+    def get_score(self):
+        return self.__score
+
+    def set_score(self, value):
+        if value >= 0:
+            self.__score = value
+            return True
+        else:
+            return False
+
+
+student = StudentScore()
+
+print("Điểm ban đầu:", student.get_score())
+
+for value in [8, 12, -1, 10]:
+    result = student.set_score(value)
+    print(result, student.get_score())
