@@ -6,17 +6,17 @@ class StudentScore:
         return self.__score
 
     def set_score(self, value):
-        if value >= 0:
+        if 0 <= value <= 10:
             self.__score = value
             return True
         else:
             return False
 
 
-student = StudentScore()
+s = StudentScore()
 
-print("Điểm ban đầu:", student.get_score())
+print("Điểm ban đầu:", s.get_score())
 
 for value in [8, 12, -1, 10]:
-    result = student.set_score(value)
-    print(result, student.get_score())
+    result = s.set_score(value)
+    print(result, s.get_score())
