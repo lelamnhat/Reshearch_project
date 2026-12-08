@@ -1,0 +1,19 @@
+class Student:
+    school = "Trường A"
+
+    def __init__(self, name):
+        self.name = name
+
+
+lan = Student("Lan")
+minh = Student("Minh")
+
+print(lan.school, minh.school)
+
+Student.school = "Trường B"
+
+print(lan.school, minh.school)
+
+lan.school = "Trường C"
+
+print(lan.school, minh.school, Student.school)
