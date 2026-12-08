@@ -1,0 +1,13 @@
+def even_numbers(a, b):
+    for i in range(a, b + 1):
+        if i % 2 == 0:
+            yield i
+
+
+for x in even_numbers(3, 10):
+    print(x, end=" ")
+
+print()
+
+for x in even_numbers(3, 3):
+    print(x, end=" ")
