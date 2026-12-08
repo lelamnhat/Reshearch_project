@@ -1,0 +1,39 @@
+class NamedItem:
+    def get_name(self):
+        return self.name
+
+    def describe(self):
+        return f"Tên: {self.name}"
+
+
+class PricedItem:
+    def get_price(self):
+        return self.price
+
+    def describe(self):
+        return f"Giá: {self.price} đồng"
+
+
+class CatalogItem(NamedItem, PricedItem):
+    pass
+
+
+class PriceFirstItem(PricedItem, NamedItem):
+    pass
+
+
+item1 = CatalogItem()
+item1.name = "Bút"
+item1.price = 5000
+
+item2 = PriceFirstItem()
+item2.name = "Bút"
+item2.price = 5000
+
+print(item1.get_name())
+print(item1.get_price())
+print(item1.describe())
+print(item2.describe())
+
+print(issubclass(CatalogItem, NamedItem))
+print(issubclass(CatalogItem, PricedItem))
