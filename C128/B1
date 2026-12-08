@@ -1,0 +1,16 @@
+class Square:
+    def __init__(self, side):
+        self.side = side
+
+    def perimeter(self):
+        return self.side * 4
+
+    def area(self):
+        return self.side ** 2
+
+
+s1 = Square(4)
+s2 = Square(7)
+
+print(s1.perimeter(), s1.area())
+print(s2.perimeter(), s2.area())
