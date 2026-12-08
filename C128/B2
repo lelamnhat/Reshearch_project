@@ -1,0 +1,23 @@
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.width * self.height
+
+    def perimeter(self):
+        return 2 * (self.width + self.height)
+
+
+class SquareFromRectangle(Rectangle):
+    pass
+
+
+r1 = Rectangle(6, 4)
+r2 = Rectangle(3, 5)
+s = SquareFromRectangle(5, 5)
+
+print(r1.area(), r1.perimeter())
+print(r2.area(), r2.perimeter())
+print(s.area(), s.perimeter())
