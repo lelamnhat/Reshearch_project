@@ -1,0 +1,26 @@
+class Product:
+    pass
+
+
+class BookProduct(Product):
+    pass
+
+
+class EbookProduct(BookProduct):
+    pass
+
+
+class Customer:
+    pass
+
+
+print(issubclass(BookProduct, Product))
+print(issubclass(Product, BookProduct))
+print(issubclass(Customer, Product))
+print(issubclass(Product, Product))
+print(issubclass(EbookProduct, Product))
+print(issubclass(EbookProduct, object))
+print(issubclass(object, Product))
+
+print(Product.__bases__[0].__name__)
+print(EbookProduct.__bases__[0].__name__)
