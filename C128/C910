@@ -1,0 +1,17 @@
+# Bài 1
+print(len("Python"))
+print(len([10, 20, 30]))
+print(len({"tên": "Lan", "điểm": 8}))
+
+print(max([7, 3, 9]))
+print(max((4, 12, 5)))
+print(max("abc"))
+
+
+# Bài 2
+def combine(a, b):
+    return a + b
+
+print(combine(2, 3))
+print(combine("Py", "thon"))
+print(combine([1], [2, 3]))
