@@ -1,0 +1,34 @@
+class Product:
+    discount_percent = 0
+
+    def __init__(self, price):
+        self.price = price
+
+    def final_price(self):
+        return self.price * (1 - Product.discount_percent / 100)
+
+    @staticmethod
+    def is_valid_discount(rate):
+        return 0 <= rate <= 100
+
+    @classmethod
+    def set_discount(cls, rate):
+        if cls.is_valid_discount(rate):
+            cls.discount_percent = rate
+
+
+p1 = Product(20000)
+p2 = Product(30000)
+
+print("Ban đầu:", p1.price, p2.price)
+
+Product.set_discount(10)
+print("Giảm 10%:", p1.final_price(), p2.final_price())
+
+Product.set_discount(120)
+print("Đặt 120%:", p1.final_price(), p2.final_price())
+
+p1.price = 40000
+print("Đổi giá p1:", p1.final_price(), p2.final_price())
+
+print("Tỷ lệ chung:", Product.discount_percent)
