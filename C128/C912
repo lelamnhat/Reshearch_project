@@ -1,0 +1,35 @@
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def total_price(self, quantity):
+        return self.price * quantity
+
+
+class DeliveryProduct(Product):
+    def __init__(self, name, price, delivery_fee):
+        super().__init__(name, price)
+        self.delivery_fee = delivery_fee
+
+    def total_price(self, quantity):
+        return super().total_price(quantity) + self.delivery_fee
+
+
+class DiscountedProduct(Product):
+    def __init__(self, name, price, discount_per_item):
+        super().__init__(name, price)
+        self.discount_per_item = discount_per_item
+
+    def total_price(self, quantity):
+        return (self.price - self.discount_per_item) * quantity
+
+
+products = [
+    Product("Vở", 20000),
+    DeliveryProduct("Vở", 20000, 10000),
+    DiscountedProduct("Vở", 20000, 2000)
+]
+
+for p in products:
+    print(p.total_price(3))
