@@ -1,0 +1,35 @@
+class Student:
+    school = "Trường A"
+
+    def __init__(self, name):
+        self.name = name
+
+    @classmethod
+    def set_school(cls, name):
+        cls.school = name
+
+
+lan = Student("Lan")
+minh = Student("Minh")
+
+Student.set_school("Trường B")
+
+print(lan.school, minh.school)
+print("Student.school:", Student.school)
+
+
+class OnlineStudent(Student):
+    pass
+
+
+OnlineStudent.set_school("Trường trực tuyến")
+
+print("OnlineStudent.school:", OnlineStudent.school)
+
+lan.school = "Trường C"
+
+print(lan.school, minh.school)
+
+del lan.school
+
+print("Sau xóa:", lan.school)
