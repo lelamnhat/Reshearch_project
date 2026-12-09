@@ -1,0 +1,37 @@
+class Square:
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        return self.side ** 2
+
+
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.width * self.height
+
+
+class Triangle:
+    def __init__(self, base, height):
+        self.base = base
+        self.height = height
+
+    def area(self):
+        return self.base * self.height / 2
+
+
+def total_area(shapes):
+    return sum(s.area() for s in shapes)
+
+
+shapes = [Square(4), Rectangle(6, 4), Triangle(4, 3)]
+
+for s in shapes:
+    print(s.area())
+
+print("Tổng:", total_area(shapes))
+print("Danh sách rỗng:", total_area([]))
