@@ -1,0 +1,44 @@
+class Ticket:
+    created_count = 0
+
+    def __init__(self):
+        Ticket.created_count += 1
+        self.ticket_no = Ticket.created_count
+
+
+t1 = Ticket()
+t2 = Ticket()
+t3 = Ticket()
+
+print("Vé:", t1.ticket_no, t2.ticket_no, t3.ticket_no)
+print("Bộ đếm:", Ticket.created_count)
+
+
+class Cart:
+    def __init__(self):
+        self.items = []
+
+    def add_item(self, name):
+        self.items.append(name)
+
+
+c1 = Cart()
+c2 = Cart()
+c1.add_item("Bút")
+
+print("Giỏ riêng:", c1.items, c2.items)
+
+
+# Thử dùng biến lớp
+class Cart2:
+    items = []
+
+    def add_item(self, name):
+        self.items.append(name)
+
+
+c3 = Cart2()
+c4 = Cart2()
+c3.add_item("Bút")
+
+print("Biến lớp:", c3.items, c4.items)
