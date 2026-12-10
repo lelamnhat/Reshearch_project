@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Góp ý</title>
+</head>
+<body>
+
+<form action="mailto:emailcuaban@gmail.com"
+      method="post" enctype="text/plain">
+
+<table align="center">
+    <tr>
+        <th colspan="2">ĐÓNG GÓP Ý KIẾN</th>
+    </tr>
+
+    <tr>
+        <td>Họ và tên:</td>
+        <td><input type="text" name="HoTen"></td>
+    </tr>
+
+    <tr>
+        <td>Nội dung đóng góp ý:</td>
+        <td>
+            <textarea name="NoiDung" rows="4" cols="30">Bạn quản trị nên thường xuyên cập nhật thông tin.</textarea>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Gửi đi">
+            <input type="reset" value="Phục hồi">
+        </td>
+    </tr>
+</table>
+
+</form>
+
+</body>
+</html>
