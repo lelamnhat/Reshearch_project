@@ -1,0 +1,7 @@
+STT	HỌ VÀ TÊN	GIỚI TÍNH	LỚP	NGÀY CÔNG		Số học sinh	Nam	Nữ			Lớp	Số HS
+1	Phùng Nguyễn Hà	Nữ	ĐT	25		Số học sinh	=COUNTIF(C2:C6;"Nam")	=COUNTIF(C2:C6;"Nữ")			ĐT	=COUNTIF(D2:D6;K2)
+2	Lưu Hà Ninh	Nam	ML	20								ML	=COUNTIF(D2:D6;K3)
+3	Đỗ Hồng Hà	Nam	TH	19								TH	=COUNTIF(D2:D6;K4)
+4	Hà Chiến	Nữ	ĐT	26								Tổng số học sinh	=COUNTA(A2:A6)
+5	Hoàng Hùng	Nam	TH	22								
+	Tổng số ngày công				=SUM(E2:E6)						
