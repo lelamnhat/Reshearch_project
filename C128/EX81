@@ -1,0 +1,14 @@
+Họ tên SV	Giới tính	Toán	Lý	Hóa	ĐTB	Trung bình	average	avt
+Nam	Nam	5	6	8	=AVERAGE(C2:E2)	Lớn nhất	max	
+Toàn	Nam	8	7	3	=AVERAGE(C3:E3)	Nhỏ nhất	min	
+An	Nữ	2	5	8	=AVERAGE(C4:E4)	đếm	count	
+Nga	Nữ	8	9	8	=AVERAGE(C5:E5)	đếm có điều kiện	countif	
+Quốc	Nam	8	7	7	=AVERAGE(C6:E6)	tách chữ	left	
+Trung	Nam	9	9	7	=AVERAGE(C7:E7)			
+Điểm lớn nhất		=MAX(C2:C7)	=MAX(D2:D7)	=MAX(E2:E7)	=MAX(F2:F7)			
+Điểm nhỏ nhất		=MIN(C2:C7)	=MIN(D2:D7)	=MIN(E2:E7)	=MIN(F2:F7)			
+Số sinh viên của lớp					=COUNTA(A2:A7)			
+Số sinh viên nam					=COUNTIF(B2:B7;"Nam")			
+Số sinh viên nữ					=COUNTIF(B2:B7;"Nữ")			
+Số sinh viên có điểm trung bình >=7					=COUNTIF(F2:F7;">=7")			
+Số sinh viên có tên bắt đầu bằng vần "T"					=COUNTIF(A2:A7;"T*")			
