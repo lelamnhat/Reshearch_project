@@ -1,0 +1,52 @@
+
+# a) Tinh dien tich hinh vuong va hinh chu nhat
+
+class Square:
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        return self.side * self.side
+
+
+class Rectangle:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.width * self.height
+
+
+square = Square(4)
+rectangle = Rectangle(6, 4)
+
+print("Dien tich hinh vuong:", square.area())
+print("Dien tich hinh chu nhat:", rectangle.area())
+
+
+# b) Tinh tien san pham va phi giao hang
+
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+    def total_price(self, quantity):
+        return self.price * quantity
+
+
+class DeliveryProduct(Product):
+    def __init__(self, name, price, delivery_fee):
+        super().__init__(name, price)
+        self.delivery_fee = delivery_fee
+
+    def total_price(self, quantity):
+        return super().total_price(quantity) + self.delivery_fee
+
+
+product = Product("Vo", 20000)
+delivery_product = DeliveryProduct("Vo", 20000, 10000)
+
+print("Tien san pham:", product.total_price(3))
+print("Tien san pham co giao hang:", delivery_product.total_price(3))
